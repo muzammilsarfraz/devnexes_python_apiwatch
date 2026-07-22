@@ -1,133 +1,163 @@
-# Devnexes APIWatch
+# 🚀 Devnexes APIWatch
 
-A professional Python-based API Reliability Monitoring and Evidence Reporting tool developed as part of the **Python Development Internship** at **Devnexes Digital Solutions Pvt. Ltd.**
-
----
-
-## 📖 Project Overview
-
-Devnexes APIWatch is designed to monitor REST APIs by checking their availability, response time, HTTP status, and response validity. The application helps detect service outages, slow responses, and unexpected behavior while generating useful monitoring reports.
-
-This project follows professional software engineering practices including modular architecture, documentation, testing, type hints, version control, and clean coding standards.
+A professional Python-based **API Reliability Monitoring and Evidence Reporting Tool** developed as part of the **Python Development Internship** at **Devnexes Digital Solutions Pvt. Ltd.**
 
 ---
 
-## 🎯 Objectives
+## 📌 Overview
 
-- Monitor multiple API endpoints.
-- Measure API response time.
-- Validate expected HTTP status codes.
-- Detect slow or failed API responses.
-- Generate monitoring reports.
-- Maintain monitoring history.
-- Provide a command-line interface (CLI) for monitoring operations.
+Devnexes APIWatch is a modular API monitoring application that checks the health, availability, and performance of REST APIs. It supports asynchronous monitoring, configurable validation rules, timeout handling, and comprehensive reporting.
+
+The project follows modern Python development practices including:
+
+- Clean Architecture
+- Modular Code Structure
+- Type Hints
+- Unit Testing
+- YAML Configuration
+- Documentation
+- Git Version Control
 
 ---
 
-## ✨ Planned Features
+# ✨ Features
+
+## ✅ Completed
 
 ### Week 1 – Monitoring Specification
-- [x] Project setup
-- [x] Repository structure
-- [x] CLI application
-- [x] YAML configuration loader
-- [x] Configuration schema
-- [x] Validation rules
-- [x] Report metrics
-- [x] Mock API scenarios
-- [x] Security policy
-- [x] Testing strategy
-- [x] Typing strategy
+- Project initialization
+- Professional folder structure
+- CLI application using Typer
+- YAML configuration loader
+- Monitoring specification
+- Validation rules
+- Report metrics
+- Mock API scenarios
+- Security policy
+- Testing strategy
+- Typing strategy
+- Project roadmap
 
-### Week 2 – API Monitoring Engine
-- [ ] Async API monitoring
-- [ ] Timeout handling
-- [ ] Retry mechanism
-- [ ] Response time measurement
-
-### Week 3 – Validation Engine
-- [ ] JSON validation
-- [ ] Failure detection
-- [ ] Consecutive failure tracking
-
-### Week 4 – Data Storage
-- [ ] SQLite integration
-- [ ] Monitoring history
-- [ ] Uptime calculation
-
-### Week 5 – Reporting
-- [ ] HTML reports
-- [ ] CLI summaries
-- [ ] Scheduler
-
-### Week 6 – Finalization
-- [ ] Unit testing
-- [ ] Documentation updates
-- [ ] Docker support (Optional)
-- [ ] Final release
+### Week 2 – Async Monitoring Engine
+- Asynchronous API monitoring
+- Concurrent API execution
+- HTTP status validation
+- Response time measurement
+- Timeout handling
+- Normalized success/failure responses
+- Mocked async unit tests
 
 ---
 
-## 📂 Project Structure
+## 🚧 Upcoming Features
+
+### Week 3 – Validation Engine
+- JSON response validation
+- Required field validation
+- Consecutive failure detection
+- Retry mechanism
+
+### Week 4 – Data Storage
+- SQLite database
+- Monitoring history
+- Uptime calculation
+- Historical analytics
+
+### Week 5 – Reporting
+- HTML reports
+- CLI summary reports
+- Scheduler support
+- Export reports
+
+### Week 6 – Finalization
+- Complete unit testing
+- Documentation improvements
+- Docker support (Optional)
+- Final release
+
+---
+
+# 📂 Project Structure
 
 ```text
 Devnexes-APIWatch/
 │
-├── src/
-│   └── apiwatch/
-│
 ├── configs/
+│   └── apis.yaml
+│
 ├── docs/
-├── tests/
-├── reports/
+│   ├── config-schema.md
+│   ├── validation-rules.md
+│   ├── report-metrics.md
+│   ├── mock-api-scenarios.md
+│   ├── project-roadmap.md
+│   ├── security-policy.md
+│   ├── testing-strategy.md
+│   └── typing-strategy.md
+│
 ├── logs/
+│
+├── reports/
+│
 ├── screenshots/
 │
-├── README.md
-├── requirements.txt
-├── pyproject.toml
+├── src/
+│   └── apiwatch/
+│       ├── __init__.py
+│       ├── cli.py
+│       ├── config.py
+│       ├── monitor.py
+│       └── main.py
+│
+├── tests/
+│   ├── test_config.py
+│   └── test_monitor.py
+│
+├── .env.example
 ├── .gitignore
-└── .env.example
+├── pyproject.toml
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-## 🛠️ Technology Stack
+# ⚙️ Technology Stack
 
-- Python 3.14
-- HTTPX
-- PyYAML
-- Typer
-- Rich
-- SQLite
-- Pytest
-- Black
-- Ruff
-- MyPy
+| Technology | Purpose |
+|------------|---------|
+| Python 3.14 | Programming Language |
+| HTTPX | Async HTTP Client |
+| Typer | Command Line Interface |
+| PyYAML | Configuration Loader |
+| Pytest | Unit Testing |
+| Pytest-AsyncIO | Async Testing |
+| RESPX | HTTP Request Mocking |
+| SQLite | Data Storage (Upcoming) |
 
 ---
 
-## ⚙️ Installation
+# ⚡ Installation
 
-Clone the repository:
-
-```bash
-git clone <https://github.com/muzammilsarfraz/devnexes_python_apiwatch.git>
-```
-
-Navigate into the project:
+## Clone Repository
 
 ```bash
-cd Devnexes-APIWatch
+git clone https://github.com/muzammilsarfraz/devnexes_python_apiwatch.git
 ```
 
-Create a virtual environment:
+## Navigate to Project
+
+```bash
+cd devnexes_python_apiwatch
+```
+
+## Create Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate the virtual environment:
+## Activate Environment
 
 ### Windows
 
@@ -135,7 +165,13 @@ Activate the virtual environment:
 .venv\Scripts\activate
 ```
 
-Install dependencies:
+### Linux / macOS
+
+```bash
+source .venv/bin/activate
+```
+
+## Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -143,40 +179,93 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Running the Application
+# ▶️ Running the Application
 
-Run the CLI:
+Start the monitoring application:
 
 ```bash
 python -m src.apiwatch.main
 ```
 
+Example Output:
+
+```text
+🚀 Devnexes APIWatch
+====================================================
+
+API: GitHub API
+Status Code: 200
+Response Time: 148 ms
+Success: True
+
+API: JSONPlaceholder
+Status Code: 200
+Response Time: 102 ms
+Success: True
+```
+
 ---
 
-## ⚙️ Configuration
+# ⚙️ Configuration
 
-API endpoints are configured in:
+All monitored APIs are defined in:
 
 ```text
 configs/apis.yaml
 ```
 
-Each endpoint contains:
+Example:
+
+```yaml
+apis:
+  - name: GitHub API
+    url: https://api.github.com
+    method: GET
+    expected_status: 200
+    timeout: 5
+    latency_threshold: 1000
+    retries: 2
+```
+
+Configuration supports:
 
 - API Name
 - URL
 - HTTP Method
 - Expected Status
 - Timeout
-- Latency Threshold
 - Retry Count
-- JSON Validation Rules
+- Latency Threshold
+- JSON Validation
+- Required Fields
 
 ---
 
-## 📄 Documentation
+# 🧪 Testing
 
-Detailed project documentation is available inside the **docs/** directory.
+Run all tests:
+
+```bash
+pytest
+```
+
+or
+
+```bash
+python -m pytest
+```
+
+Current tests include:
+
+- Configuration Loader
+- Async API Monitoring
+- Mock HTTP Responses
+
+---
+
+# 📄 Documentation
+
+Project documentation is located inside the **docs/** directory.
 
 Included documents:
 
@@ -191,50 +280,80 @@ Included documents:
 
 ---
 
-## 🧪 Testing
+# 🔒 Security
 
-Testing will include:
+This project follows basic security best practices.
 
-- Unit Tests
-- Integration Tests
-- Manual Testing
-- Mock API Scenarios
-
-Tests are located in the **tests/** directory.
+- No secrets stored in source code
+- Environment variables managed using `.env`
+- Sensitive files excluded via `.gitignore`
+- Modular architecture for maintainability
 
 ---
 
-## 🔒 Security
-
-- Secrets are never stored in source code.
-- Environment variables are managed using `.env`.
-- Sensitive files are excluded using `.gitignore`.
-
----
-
-## 📅 Weekly Progress
+# 📊 Progress
 
 | Week | Status |
 |------|--------|
-| Week 1 | ✅ Completed |
-| Week 2 | ⏳ In Progress |
-| Week 3 | ⏳ Pending |
-| Week 4 | ⏳ Pending |
-| Week 5 | ⏳ Pending |
-| Week 6 | ⏳ Pending |
+| Week 1 – Monitoring Specification | ✅ Completed |
+| Week 2 – Async Monitoring Engine | ✅ Completed |
+| Week 3 – Validation Engine | ⏳ In Progress |
+| Week 4 – Data Storage | ⏳ Pending |
+| Week 5 – Reporting | ⏳ Pending |
+| Week 6 – Finalization | ⏳ Pending |
 
 ---
 
-## 👨‍💻 Developer
+# 📸 Screenshots
+
+Project screenshots are available inside the **screenshots/** directory.
+
+Recommended screenshots include:
+
+- Project Structure
+- CLI Output
+- GitHub Repository
+- README Preview
+
+---
+
+# 📈 Future Improvements
+
+- Email Notifications
+- Slack/Discord Alerts
+- Docker Deployment
+- Prometheus Integration
+- Grafana Dashboard
+- REST API Interface
+- Web Dashboard
+
+---
+
+# 🤝 Contributing
+
+This repository is part of an internship project.
+
+Suggestions and feedback are welcome.
+
+---
+
+# 👨‍💻 Developer
 
 **Muhammad Muzammil Sarfraz**
+
+BS Information Technology Student
 
 Python Development Intern
 
 Devnexes Digital Solutions Pvt. Ltd.
 
+GitHub:
+https://github.com/muzammilsarfraz
+
 ---
 
-## 📜 License
+# 📜 License
 
 This project is developed for educational and internship purposes.
+
+© 2026 Muhammad Muzammil Sarfraz
