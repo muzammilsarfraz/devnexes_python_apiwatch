@@ -112,7 +112,7 @@ Devnexes-APIWatch/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/muzammilsarfraz/devnexes_python_apiwatch.git>
 ```
 
 Navigate into the project:
