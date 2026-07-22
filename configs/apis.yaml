@@ -1,12 +1,21 @@
 apis:
   - name: GitHub API
     url: https://api.github.com
+    method: GET
     expected_status: 200
     timeout: 5
     latency_threshold: 1000
+    retries: 2
+    validate_json: false
 
   - name: JSONPlaceholder
     url: https://jsonplaceholder.typicode.com/posts/1
+    method: GET
     expected_status: 200
     timeout: 5
     latency_threshold: 1000
+    retries: 2
+    validate_json: true
+    required_fields:
+      - id
+      - title
