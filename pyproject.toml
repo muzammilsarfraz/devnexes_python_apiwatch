@@ -1,0 +1,22 @@
+[project]
+name = "devnexes-apiwatch"
+version = "0.1.0"
+description = "API Reliability Monitoring and Evidence Reporter"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "httpx",
+    "pyyaml",
+    "rich",
+    "typer",
+]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
